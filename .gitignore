@@ -1,0 +1,6 @@
+.venv
+.idea
+data/
+some/
+feature_importance.png
+maksim/
